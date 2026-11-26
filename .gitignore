@@ -1,0 +1,25 @@
+
+# Python virtual environment
+.venv/
+venv/
+.venv312/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ChromaDB generated data
+data/chroma/
+
+# Uploaded documents
+data/uploads/
+
+# Testing and editor files
+.pytest_cache/
+.vscode/
+*.log
